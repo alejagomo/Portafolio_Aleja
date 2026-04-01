@@ -43,6 +43,16 @@ INSTALLATION & USAGE
 GIT WORKFLOW
 ----------------------------------------
 
+WHEN CREATING A NEW REPOSITOTY ON THE COMMAND LINE
+
+echo "# Portafolio_Aleja" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/alejagomo/Portafolio_Aleja.git
+git push -u origin main
+
 Before starting work:
    git pull origin main
 
